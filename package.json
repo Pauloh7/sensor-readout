@@ -1,0 +1,49 @@
+{
+  "name": "sensor-readout",
+  "version": "0.1.0",
+  "description": "Report which browser APIs a bot-detection script reads, and what changed between versions",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "sensor-readout": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "evaluate": "tsx scripts/evaluate.ts",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@fingerprintjs/botd": "^2.0.0",
+    "@types/babel__traverse": "^7.28.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "javascript-obfuscator": "^5.12.2",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@babel/parser": "^8.1.9",
+    "@babel/traverse": "^8.1.8",
+    "@babel/types": "^8.1.8",
+    "playwright": "^1.66.1"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Pauloh7/sensor-readout.git"
+  }
+}

@@ -1,0 +1,135 @@
+{
+ "createdAt": "2026-12-21T23:05:49.829Z",
+ "browser": "chromium 161.0.8219.4",
+ "catalogSize": 1845,
+ "target": "@fingerprintjs/botd 2.0.0",
+ "obfuscator": "javascript-obfuscator 5.12.2",
+ "seed": 20261221,
+ "call": "BotD.load({ monitoring: false }).then(function (d) { return d.detect(); })",
+ "variants": [
+  {
+   "variant": "clean",
+   "bytes": 27501,
+   "sha256": "c310713546483eb3af64a20c069776ad6501fca70e4ac013cadf48c0c1c9e966",
+   "runs": 3,
+   "dynamic": {
+    "apisStable": 33,
+    "apisAnyRun": 33,
+    "recall": 1,
+    "missed": [],
+    "extra": []
+   },
+   "static": {
+    "apis": 43,
+    "recall": 1,
+    "missedCount": 0
+   },
+   "detect": {
+    "bot": true,
+    "botKind": "headless_chrome"
+   },
+   "detectSameAsClean": true,
+   "pageErrors": []
+  },
+  {
+   "variant": "low-obfuscation",
+   "bytes": 27924,
+   "sha256": "d3fdee7e8b5a4d75a74ee5400631b83d8de187108c877773c91773d1412c20d6",
+   "runs": 3,
+   "dynamic": {
+    "apisStable": 33,
+    "apisAnyRun": 33,
+    "recall": 1,
+    "missed": [],
+    "extra": []
+   },
+   "static": {
+    "apis": 46,
+    "recall": 1,
+    "missedCount": 0
+   },
+   "detect": {
+    "bot": true,
+    "botKind": "headless_chrome"
+   },
+   "detectSameAsClean": true,
+   "pageErrors": []
+  },
+  {
+   "variant": "medium-obfuscation",
+   "bytes": 124807,
+   "sha256": "c8e1a7910d41666311d32f6f185232199ff76b850567ff37e93ad37de4db61d7",
+   "runs": 3,
+   "dynamic": {
+    "apisStable": 33,
+    "apisAnyRun": 33,
+    "recall": 1,
+    "missed": [],
+    "extra": []
+   },
+   "static": {
+    "apis": 16,
+    "recall": 0.349,
+    "missedCount": 28
+   },
+   "detect": {
+    "bot": true,
+    "botKind": "headless_chrome"
+   },
+   "detectSameAsClean": true,
+   "pageErrors": []
+  },
+  {
+   "variant": "high-obfuscation",
+   "bytes": 323490,
+   "sha256": "2da1ab65fce1a47bb6057ec27e07512321b61887ec04de441caf39babb59db21",
+   "runs": 3,
+   "dynamic": {
+    "apisStable": 33,
+    "apisAnyRun": 33,
+    "recall": 1,
+    "missed": [],
+    "extra": []
+   },
+   "static": {
+    "apis": 4,
+    "recall": 0.093,
+    "missedCount": 39
+   },
+   "detect": {
+    "bot": true,
+    "botKind": "headless_chrome"
+   },
+   "detectSameAsClean": true,
+   "pageErrors": []
+  }
+ ],
+ "changeDetection": [
+  {
+   "variant": "control",
+   "sha256": "c3013004d5c97a7babd06cb36f74a8a25c604dcdc4f1f6777a3251736c9273e1",
+   "removed": [
+    "Navigator.prototype.webdriver"
+   ],
+   "added": [],
+   "exact": true,
+   "detect": {
+    "bot": true,
+    "botKind": "headless_chrome"
+   }
+  },
+  {
+   "variant": "control + high-obfuscation",
+   "sha256": "e140c07fa864937a06719724d06cfac166bba07f0b4acb0f5da8110dbcfbf8a6",
+   "removed": [
+    "Navigator.prototype.webdriver"
+   ],
+   "added": [],
+   "exact": true,
+   "detect": {
+    "bot": true,
+    "botKind": "headless_chrome"
+   }
+  }
+ ]
+}
